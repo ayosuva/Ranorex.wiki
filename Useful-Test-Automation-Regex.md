@@ -1,16 +1,16 @@
 To get only number from the string
-```c#
+```js
 \d+
 ```
 To get just amount value
-```c#
+```js
 ([0-9]+[\\.,0-9]*)
 ```
 To get first 5 characters from a string 
-```c#
+```js
 ^.{5}
 ```
 To get the text of btw two strings
-```c#
+```js
 (?<=Reference is )(.*)(?= and)
 ```

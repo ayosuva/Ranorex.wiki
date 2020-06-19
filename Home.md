@@ -1,7 +1,7 @@
 1. To get current Test case name:
 
 ```c#
-var curTestCase = (TestCaseNode)TestSuite.CurrentTestContainer;`
+var curTestCase = (TestCaseNode)TestSuite.CurrentTestContainer;
 string tcName = curTestCase.Name;`
 ```
 2.To add image in report
